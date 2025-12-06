@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Sushi Set Đặc Biệt (12 miếng)",
+    "short_description": "Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.",
+    "long_description": "Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.",
+    "category": "Sushi & Sashimi",
+    "price": 450000,
+    "availability": true
+  },
+  {
+    "name": "Sashimi Tổng Hợp 5 Loại (15 lát)",
+    "short_description": "Cá hồi Na Uy, cá ngừ otoro, bạch tuộc, sò đỏ, cá tráp Nhật.",
+    "long_description": "15 lát sashimi dày cắt chuẩn tay đầu bếp 15 năm kinh nghiệm. Nguyên liệu bay trực tiếp từ Tsukiji và Hokkaido mỗi sáng. Kèm củ cải bào sợi, lá shiso và wasabi tươi xay.",
+    "category": "Sushi & Sashimi",
+    "price": 580000,
+    "availability": true
+  },
+  {
+    "name": "Aburi Salmon Mentai Roll (8 miếng)",
+    "short_description": "Cá hồi Na Uy khò lửa, sốt mentaiko, phô mai tan chảy, bọc rong biển giòn.",
+    "long_description": "Cá hồi Na Uy tươi được khò lửa nhẹ mặt trên, phủ sốt trứng cá tuyết mentaiko nhà làm béo ngậy, phô mai mozzarella tan chảy, cuốn cùng cơm sushi dẻo và rong biển nori cao cấp. Cắt 8 miếng vừa ăn.",
+    "category": "Sushi & Sashimi",
+    "price": 220000,
+    "availability": true
+  },
+  {
+    "name": "Unagi Don - Cơm Lươn Nướng Nhật",
+    "short_description": "Lươn Nhật nướng kabayaki, sốt tare ngọt đậm, cơm Nhật nóng hổi.",
+    "long_description": "Con lươn Nhật sống nặng 250-300g được hấp sơ rồi nướng than 3 lần với sốt tare gia truyền hơn 100 năm tuổi. Đặt lên bát cơm Koshihikari nóng hổi, rắc thêm chút bột sansho và hành lá thái nhỏ.",
+    "category": "Cơm & Donburi",
+    "price": 380000,
+    "availability": true
+  },
+  {
+    "name": "Tonkotsu Ramen Truyền Thống",
+    "short_description": "Nước dùng xương heo ninh 18 tiếng, mì tươi, chashu, trứng lòng đào.",
+    "long_description": "Nước dùng ninh xương ống heo và sụn trong 18 tiếng, tạo độ sánh và mùi thơm đặc trưng. Mì tươi dai làm tại chỗ, topping gồm 2 lát thịt vai heo chashu mềm tan, trứng lòng đào ajitama, măng khô, rong biển, hành lá và tỏi đen.",
+    "category": "Ramen",
+    "price": 185000,
+    "availability": true
+  },
+  {
+    "name": "Black Garlic Oil Ramen",
+    "short_description": "Tonkotsu kết hợp dầu tỏi đen thơm lừng, thịt chashu hun khói.",
+    "long_description": "Dựa trên nước dùng tonkotsu nguyên bản, thêm dầu tỏi đen lên men 45 ngày, tạo màu đen tuyền và hương thơm nồng nàn. Thịt chashu được hun khói nhẹ bằng gỗ anh đào Nhật Bản.",
+    "category": "Ramen",
+    "price": 195000,
+    "availability": true
+  },
+  {
+    "name": "Spicy Miso Ramen",
+    "short_description": "Miso Hokkaido cay nhẹ, thịt heo băm xào cay, bắp cải, giá đỗ.",
+    "long_description": "Nước dùng miso đỏ Hokkaido kết hợp 3 loại ớt Nhật cay vừa phải, thịt heo băm xào cay kiểu Tứ Xuyên nhưng điều chỉnh theo khẩu vị Nhật. Topping đầy đặn với bắp cải luộc, giá đỗ, bơ tan chảy và mực cay.",
+    "category": "Ramen",
+    "price": 198000,
+    "availability": true
+  },
+  {
+    "name": "Gyudon - Cơm Thịt Bò Nhật",
+    "short_description": "Thịt bò Wagyu thái mỏng nấu kiểu Nhật, hành tây, trứng gà ta.",
+    "long_description": "Thịt bò Wagyu Úc/Mỹ thái mỏng nấu với nước tương, mirin, sake và đường theo công thức Yoshinoya cổ điển. Hành tây ngọt, trứng gà ta lòng đào, kèm dưa chua đỏ shiba và mù tạt.",
+    "category": "Cơm & Donburi",
+    "price": 165000,
+    "availability": true
+  },
+  {
+    "name": "Katsu Curry - Cơm Cà Ri Nhật + Thịt Cốt Lết",
+    "short_description": "Cà ri Nhật sánh đặc, thịt heo cốt lết chiên xù, fukujinzuke.",
+    "long_description": "Cà ri Nhật nấu từ hơn 20 loại gia vị, thêm táo và mật ong cho vị ngọt thanh. Thịt cốt lết heo chiên xù giòn rụm, cắt khoanh đẹp mắt. Kèm cơm Nhật, fukujinzuke và rau củ ngâm.",
+    "category": "Cơm & Donburi",
+    "price": 175000,
+    "availability": true
+  },
+  {
+    "name": "Tempura Moriawase",
+    "short_description": "Tôm sú, cá hương, cà tím, khoai lang, bí đỏ chiên tempura.",
+    "long_description": "Tôm sú tươi size 8-10 con/kg, cá hương, các loại rau củ theo mùa được nhúng bột tempura lạnh và chiên ở 180°C để giữ độ giòn lâu. Chấm cùng nước tentsuyu và củ cải trắng bào.",
+    "category": "Món Chiên & Khai Vị",
+    "price": 250000,
+    "availability": true
+  },
+  {
+    "name": "Tako Karaage - Bạch Tuộc Chiên Giòn",
+    "short_description": "Chân bạch tuộc Tây Ban Nha chiên bột, muối tiêu Nhật.",
+    "long_description": "Chân bạch tuộc lớn nhập từ Tây Ban Nha, luộc sơ rồi áo bột chiên giòn tan bên ngoài, bên trong vẫn mềm ngọt. Rắc muối tiêu xanh Nhật Bản và chanh dây.",
+    "category": "Món Chiên & Khai Vị",
+    "price": 190000,
+    "availability": true
+  },
+  {
+    "name": "Gyoza - Bánh Xếp Nhật Nhân Tôm Thịt (6 cái)",
+    "short_description": "Vỏ mỏng tự làm, nhân tôm thịt heo, chiên áp chảo.",
+    "long_description": "Vỏ gyoza tráng mỏng tay, nhân gồm 60% thịt heo Iberico và 40% tôm tươi băm nhuyễn, thêm bắp cải, hành lá, tỏi. Chiên áp chảo một mặt vàng giòn, mặt còn lại hấp mềm.",
+    "category": "Món Chiên & Khai Vị",
+    "price": 95000,
+    "availability": true
+  },
+  {
+    "name": "Takoyaki - Bạch Tuộc Nướng Viên (8 viên)",
+    "short_description": "Viên bạch tuộc nóng hổi, sốt takoyaki, mayonnaise, cá bào.",
+    "long_description": "Bạch tuộc nguyên con được cắt khối đặt giữa viên bột, nướng trong khuôn đồng cho vỏ ngoài giòn, bên trong mềm mịn. Phủ sốt takoyaki ngọt, mayo Nhật, rong biển và cá bào katsuobushi nhảy múa.",
+    "category": "Món Chiên & Khai Vị",
+    "price": 85000,
+    "availability": true
+  },
+  {
+    "name": "Chawanmushi - Trứng Hấp Kiểu Nhật",
+    "short_description": "Trứng hấp mịn màng với tôm, nấm đông cô, ginkgo, nước dùng dashi.",
+    "long_description": "Trứng gà ta đánh tan với nước dùng dashi tỉ lệ 1:3, hấp cách thủy 12 phút ở 85°C. Bên trong có tôm luộc, nấm đông cô, bạch quả và chút thịt gà. Ăn nóng, mịn như lụa.",
+    "category": "Món Chiên & Khai Vị",
+    "price": 75000,
+    "availability": false
+  },
+  {
+    "name": "Edamame - Đậu Nành Nhật Luộc",
+    "short_description": "Đậu nành Nhật non luộc muối biển, còn vỏ xanh mướt.",
+    "long_description": "Đậu nành Nhật nhập khẩu, luộc vừa chín tới với muối biển Okinawa, giữ nguyên màu xanh đẹp mắt và vị ngọt tự nhiên. Món nhắm lý tưởng khi chờ món chính.",
+    "category": "Món Chiên & Khai Vị",
+    "price": 55000,
+    "availability": true
+  },
+  {
+    "name": "Salmon Teriyaki Don",
+    "short_description": "Cá hồi Na Uy áp chảo sốt teriyaki, cơm Nhật, rong biển.",
+    "long_description": "Miếng cá hồi Na Uy phi-lê dày 180g, áp chảo tái mặt ngoài, sốt teriyaki ngọt mặn đậm đà. Đặt lên bát cơm nóng, rắc mè rang và hành lá thái nhỏ.",
+    "category": "Cơm & Donburi",
+    "price": 295000,
+    "availability": true
+  },
+  {
+    "name": "Kaisen Chirashi Don - Cơm Trộn Hải Sản",
+    "short_description": "Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.",
+    "long_description": "Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.",
+    "category": "Cơm & Donburi",
+    "price": 420000,
+    "availability": true
+  },
+  {
+    "name": "Oyako Don - Cơm Gà Trứng Nhật",
+    "short_description": "Gà ta nấu nước tương, trứng gà đánh tan, hành tây.",
+    "long_description": "Thịt đùi gà ta lọc xương, nấu với nước tương-mirin và hành tây ngọt. Khi gần chín đổ trứng gà đánh tan lên trên, đậy nắp 10 giây cho trứng chín tới. Rưới lên cơm nóng.",
+    "category": "Cơm & Donburi",
+    "price": 135000,
+    "availability": false
+  },
+  {
+    "name": "Shoyu Ramen Cổ Điển",
+    "short_description": "Nước dùng gà + cá ngừ khô, xì dầu Nhật 150 năm tuổi, chashu.",
+    "long_description": "Nước dùng trong veo ninh từ xương gà và cá ngừ khô katsuo, thêm xì dầu Koikuchi 150 năm tuổi của Kikkoman. Mì tươi, chashu vai heo mềm, măng khô menma và hành lá.",
+    "category": "Ramen",
+    "price": 175000,
+    "availability": true
+  },
+  {
+    "name": "Tsukemen - Mì Chấm Ramen",
+    "short_description": "Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.",
+    "long_description": "Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.",
+    "category": "Ramen",
+    "price": 195000,
+    "availability": true
+  },
+  {
+    "name": "Ebi Tempura Udon",
+    "short_description": "Mì udon nóng, nước dùng dashi, 4 con tôm tempura lớn.",
+    "long_description": "Mì udon tươi dai, nước dùng dashi trong veo từ cá ngừ khô và tảo bẹ. Topping gồm 4 con tôm sú tempura cỡ lớn, hành lá, gừng hồng và chút bột ớt shichimi.",
+    "category": "Udon & Soba",
+    "price": 210000,
+    "availability": false
+  },
+  {
+    "name": "Zaru Soba - Mì Kiều Mạch Lạnh",
+    "short_description": "Mì soba lạnh, nước chấm mentsuyu, wasabi, hành lá.",
+    "long_description": "Mì kiều mạch soba 80% buckwheat, cán mỏng và cắt đều tay. Để lạnh trên mâm tre, chấm nước mentsuyu mát lạnh có wasabi và hành lá thái nhỏ.",
+    "category": "Udon & Soba",
+    "price": 145000,
+    "availability": true
+  },
+  {
+    "name": "Matcha Tiramisu",
+    "short_description": "Tiramisu vị trà xanh Matcha Uji, phô mai mascarpone.",
+    "long_description": "Lớp bánh ladyfinger thấm cà phê và rượu rum nhẹ, xen kẽ kem mascarpone trộn bột matcha Uji thượng hạng. Rắc thêm bột matcha và đậu đỏ ngọt.",
+    "category": "Tráng Miệng",
+    "price": 85000,
+    "availability": true
+  },
+  {
+    "name": "Mochi Kem 3 Vị (Dâu - Matcha - Xoài)",
+    "short_description": "Bánh mochi dẻo nhân kem lạnh, 3 vị trong 1 hộp.",
+    "long_description": "Vỏ mochi dẻo làm từ bột nếp Nhật, nhân kem lạnh vị dâu tây, trà xanh matcha và xoài Đài Loan. Bảo quản đông lạnh, ăn lạnh cực ngon.",
+    "category": "Tráng Miệng",
+    "price": 75000,
+    "availability": true
+  },
+  {
+    "name": "Dorayaki Nhân Đậu Đỏ",
+    "short_description": "Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.",
+    "long_description": "Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.",
+    "category": "Tráng Miệng",
+    "price": 60000,
+    "availability": false
+  },
+  {
+    "name": "Warabi Mochi Trà Xanh",
+    "short_description": "Thạch chiến đấu trong veo, bột kinako, mật đen kuromitsu.",
+    "long_description": "Thạch làm từ tinh bột bracken, trong veo và dai mềm đặc trưng. Rắc bột đậu nành rang kinako thơm lừng, ăn kèm mật đen Okinawa kuromitsu.",
+    "category": "Tráng Miệng",
+    "price": 70000,
+    "availability": true
+  },
+  {
+    "name": "Yuzu Cheesecake",
+    "short_description": "Cheesecake lạnh vị chanh yuzu Nhật Bản, đế bánh quy.",
+    "long_description": "Phô mai cream cheese kết hợp nước và vỏ yuzu tươi từ Kochi, tạo vị chua thanh mát đặc trưng. Đế bánh quy bơ giòn, trang trí lát yuzu sấy.",
+    "category": "Tráng Miệng",
+    "price": 95000,
+    "availability": true
+  },
+  {
+    "name": "Anmitsu - Thạch Trái Cây Nhật",
+    "short_description": "Thạch agar, đậu đỏ, trái cây tươi, mật đen, kem mochi.",
+    "long_description": "Thạch agar trong veo cắt hạt lựu, đậu đỏ ngọt, trái cây theo mùa (dâu, xoài, thanh long), chút kem mochi và rưới mật đen kuromitsu lên trên.",
+    "category": "Tráng Miệng",
+    "price": 80000,
+    "availability": true
+  },
+  {
+    "name": "Hokkaido Milk Pudding",
+    "short_description": "Bánh flan sữa Hokkaido nguyên chất, sốt caramel nhẹ.",
+    "long_description": "Sử dụng 100% sữa tươi Hokkaido 3.8% fat, hấp cách thủy cho mềm mịn như lụa. Caramel thắng vừa đắng để cân bằng độ béo của sữa.",
+    "category": "Tráng Miệng",
+    "price": 65000,
+    "availability": true
+  }
+]

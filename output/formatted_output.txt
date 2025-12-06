@@ -1,0 +1,960 @@
+================================================================================
+Câu hỏi 1: Cho tôi hỏi Sushi Set Đặc Biệt giá bao nhiêu ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.955)
+Tên món ăn: Sushi Set Đặc Biệt (12 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.
+Miêu tả dài: Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.
+Đơn giá: 450,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sushi Set Đặc Biệt (12 miếng)
+
+[Thông tin 2] (Độ liên quan: 0.005)
+Tên món ăn: Sashimi Tổng Hợp 5 Loại (15 lát)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Cá hồi Na Uy, cá ngừ otoro, bạch tuộc, sò đỏ, cá tráp Nhật.
+Miêu tả dài: 15 lát sashimi dày cắt chuẩn tay đầu bếp 15 năm kinh nghiệm. Nguyên liệu bay trực tiếp từ Tsukiji và Hokkaido mỗi sáng. Kèm củ cải bào sợi, lá shiso và wasabi tươi xay.
+Đơn giá: 580,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sashimi Tổng Hợp 5 Loại (15 lát)
+
+[Thông tin 3] (Độ liên quan: 0.001)
+Tên món ăn: Aburi Salmon Mentai Roll (8 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Cá hồi Na Uy khò lửa, sốt mentaiko, phô mai tan chảy, bọc rong biển giòn.
+Miêu tả dài: Cá hồi Na Uy tươi được khò lửa nhẹ mặt trên, phủ sốt trứng cá tuyết mentaiko nhà làm béo ngậy, phô mai mozzarella tan chảy, cuốn cùng cơm sushi dẻo và rong biển nori cao cấp. Cắt 8 miếng vừa ăn.
+Đơn giá: 220,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Aburi Salmon Mentai Roll (8 miếng)
+
+Câu trả lời:
+Sushi Set Đặc Biệt giá 450,000 VNĐ, vẫn còn hàng. Bạn muốn đặt không?
+
+================================================================================
+Câu hỏi 2: Quán có món cơm lươn Unagi Don không?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.893)
+Tên món ăn: Unagi Don - Cơm Lươn Nướng Nhật
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Lươn Nhật nướng kabayaki, sốt tare ngọt đậm, cơm Nhật nóng hổi.
+Miêu tả dài: Con lươn Nhật sống nặng 250-300g được hấp sơ rồi nướng than 3 lần với sốt tare gia truyền hơn 100 năm tuổi. Đặt lên bát cơm Koshihikari nóng hổi, rắc thêm chút bột sansho và hành lá thái nhỏ.
+Đơn giá: 380,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Unagi Don - Cơm Lươn Nướng Nhật
+
+[Thông tin 2] (Độ liên quan: 0.011)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+[Thông tin 3] (Độ liên quan: 0.010)
+Tên món ăn: Salmon Teriyaki Don
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cá hồi Na Uy áp chảo sốt teriyaki, cơm Nhật, rong biển.
+Miêu tả dài: Miếng cá hồi Na Uy phi-lê dày 180g, áp chảo tái mặt ngoài, sốt teriyaki ngọt mặn đậm đà. Đặt lên bát cơm nóng, rắc mè rang và hành lá thái nhỏ.
+Đơn giá: 295,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Salmon Teriyaki Don
+
+Câu trả lời:
+Vâng, quán có món cơm lươn Unagi Don. Món này vẫn còn hàng.
+
+================================================================================
+Câu hỏi 3: Trong bộ Sushi Set Đặc Biệt 12 miếng có những loại topping nào vậy?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.998)
+Tên món ăn: Sushi Set Đặc Biệt (12 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.
+Miêu tả dài: Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.
+Đơn giá: 450,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sushi Set Đặc Biệt (12 miếng)
+
+[Thông tin 2] (Độ liên quan: 0.087)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+[Thông tin 3] (Độ liên quan: 0.005)
+Tên món ăn: Ebi Tempura Udon
+Món thuộc hạng mục: Udon & Soba
+Miêu tả ngắn: Mì udon nóng, nước dùng dashi, 4 con tôm tempura lớn.
+Miêu tả dài: Mì udon tươi dai, nước dùng dashi trong veo từ cá ngừ khô và tảo bẹ. Topping gồm 4 con tôm sú tempura cỡ lớn, hành lá, gừng hồng và chút bột ớt shichimi.
+Đơn giá: 210,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Ebi Tempura Udon
+
+Câu trả lời:
+Bộ Sushi Set Đặc Biệt 12 miếng gồm 3 miếng cá hồi Na Uy, 2 miếng bụng cá ngừ otoro, 2 miếng tôm, 2 miếng lươn nướng kabayaki, 1 miếng sò đỏ Hokkaido, 1 miếng trứng cuộn và 1 thanh cua.
+
+================================================================================
+Câu hỏi 4: Tonkotsu Ramen của quán nấu như thế nào ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.888)
+Tên món ăn: Tonkotsu Ramen Truyền Thống
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Nước dùng xương heo ninh 18 tiếng, mì tươi, chashu, trứng lòng đào.
+Miêu tả dài: Nước dùng ninh xương ống heo và sụn trong 18 tiếng, tạo độ sánh và mùi thơm đặc trưng. Mì tươi dai làm tại chỗ, topping gồm 2 lát thịt vai heo chashu mềm tan, trứng lòng đào ajitama, măng khô, rong biển, hành lá và tỏi đen.
+Đơn giá: 185,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tonkotsu Ramen Truyền Thống
+
+[Thông tin 2] (Độ liên quan: 0.648)
+Tên món ăn: Black Garlic Oil Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Tonkotsu kết hợp dầu tỏi đen thơm lừng, thịt chashu hun khói.
+Miêu tả dài: Dựa trên nước dùng tonkotsu nguyên bản, thêm dầu tỏi đen lên men 45 ngày, tạo màu đen tuyền và hương thơm nồng nàn. Thịt chashu được hun khói nhẹ bằng gỗ anh đào Nhật Bản.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Black Garlic Oil Ramen
+
+[Thông tin 3] (Độ liên quan: 0.024)
+Tên món ăn: Tsukemen - Mì Chấm Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.
+Miêu tả dài: Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tsukemen - Mì Chấm Ramen
+
+Câu trả lời:
+Tonkotsu Ramen truyền thống của chúng tôi nấu nước dùng từ xương heo ninh 18 tiếng, tạo độ sánh và mùi thơm đặc trưng. Mì tươi dai, topping gồm 2 lát thịt vai heo chashu mềm tan, trứng lòng đào, măng khô, rong biển, hành lá và tỏi đen. Bạn có muốn biết thêm thông tin nào khác không?
+
+================================================================================
+Câu hỏi 5: Hiện tại có món Matcha Tiramisu không anh/chị?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.819)
+Tên món ăn: Matcha Tiramisu
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Tiramisu vị trà xanh Matcha Uji, phô mai mascarpone.
+Miêu tả dài: Lớp bánh ladyfinger thấm cà phê và rượu rum nhẹ, xen kẽ kem mascarpone trộn bột matcha Uji thượng hạng. Rắc thêm bột matcha và đậu đỏ ngọt.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Matcha Tiramisu
+
+[Thông tin 2] (Độ liên quan: 0.003)
+Tên món ăn: Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh mochi dẻo nhân kem lạnh, 3 vị trong 1 hộp.
+Miêu tả dài: Vỏ mochi dẻo làm từ bột nếp Nhật, nhân kem lạnh vị dâu tây, trà xanh matcha và xoài Đài Loan. Bảo quản đông lạnh, ăn lạnh cực ngon.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+
+[Thông tin 3] (Độ liên quan: 0.000)
+Tên món ăn: Chawanmushi - Trứng Hấp Kiểu Nhật
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Trứng hấp mịn màng với tôm, nấm đông cô, ginkgo, nước dùng dashi.
+Miêu tả dài: Trứng gà ta đánh tan với nước dùng dashi tỉ lệ 1:3, hấp cách thủy 12 phút ở 85°C. Bên trong có tôm luộc, nấm đông cô, bạch quả và chút thịt gà. Ăn nóng, mịn như lụa.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Chawanmushi - Trứng Hấp Kiểu Nhật
+
+Câu trả lời:
+Vẫn còn hàng cho món Matcha Tiramisu. Bạn muốn đặt không?
+
+================================================================================
+Câu hỏi 6: Aburi Salmon Mentai Roll giá bao nhiêu và có mấy miếng?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.994)
+Tên món ăn: Aburi Salmon Mentai Roll (8 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Cá hồi Na Uy khò lửa, sốt mentaiko, phô mai tan chảy, bọc rong biển giòn.
+Miêu tả dài: Cá hồi Na Uy tươi được khò lửa nhẹ mặt trên, phủ sốt trứng cá tuyết mentaiko nhà làm béo ngậy, phô mai mozzarella tan chảy, cuốn cùng cơm sushi dẻo và rong biển nori cao cấp. Cắt 8 miếng vừa ăn.
+Đơn giá: 220,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Aburi Salmon Mentai Roll (8 miếng)
+
+[Thông tin 2] (Độ liên quan: 0.002)
+Tên món ăn: Sushi Set Đặc Biệt (12 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.
+Miêu tả dài: Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.
+Đơn giá: 450,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sushi Set Đặc Biệt (12 miếng)
+
+[Thông tin 3] (Độ liên quan: 0.001)
+Tên món ăn: Salmon Teriyaki Don
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cá hồi Na Uy áp chảo sốt teriyaki, cơm Nhật, rong biển.
+Miêu tả dài: Miếng cá hồi Na Uy phi-lê dày 180g, áp chảo tái mặt ngoài, sốt teriyaki ngọt mặn đậm đà. Đặt lên bát cơm nóng, rắc mè rang và hành lá thái nhỏ.
+Đơn giá: 295,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Salmon Teriyaki Don
+
+Câu trả lời:
+Aburi Salmon Mentai Roll giá 220.000 VNĐ, có 8 miếng. Bạn muốn đặt không?
+
+================================================================================
+Câu hỏi 7: Các món khai vị kiểu Nhật của quán có những món gì ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.170)
+Tên món ăn: Chawanmushi - Trứng Hấp Kiểu Nhật
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Trứng hấp mịn màng với tôm, nấm đông cô, ginkgo, nước dùng dashi.
+Miêu tả dài: Trứng gà ta đánh tan với nước dùng dashi tỉ lệ 1:3, hấp cách thủy 12 phút ở 85°C. Bên trong có tôm luộc, nấm đông cô, bạch quả và chút thịt gà. Ăn nóng, mịn như lụa.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Chawanmushi - Trứng Hấp Kiểu Nhật
+
+[Thông tin 2] (Độ liên quan: 0.033)
+Tên món ăn: Edamame - Đậu Nành Nhật Luộc
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Đậu nành Nhật non luộc muối biển, còn vỏ xanh mướt.
+Miêu tả dài: Đậu nành Nhật nhập khẩu, luộc vừa chín tới với muối biển Okinawa, giữ nguyên màu xanh đẹp mắt và vị ngọt tự nhiên. Món nhắm lý tưởng khi chờ món chính.
+Đơn giá: 55,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Edamame - Đậu Nành Nhật Luộc
+
+[Thông tin 3] (Độ liên quan: 0.028)
+Tên món ăn: Takoyaki - Bạch Tuộc Nướng Viên (8 viên)
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Viên bạch tuộc nóng hổi, sốt takoyaki, mayonnaise, cá bào.
+Miêu tả dài: Bạch tuộc nguyên con được cắt khối đặt giữa viên bột, nướng trong khuôn đồng cho vỏ ngoài giòn, bên trong mềm mịn. Phủ sốt takoyaki ngọt, mayo Nhật, rong biển và cá bào katsuobushi nhảy múa.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Takoyaki - Bạch Tuộc Nướng Viên (8 viên)
+
+Câu trả lời:
+Quán có hai món khai vị kiểu Nhật, đó là Chawanmushi và Takoyaki. Món còn lại là Edamame. Bạn muốn biết thêm thông tin về chúng không?
+
+================================================================================
+Câu hỏi 8: Kaisen Chirashi Don giá bao nhiêu tiền một bát?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.944)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+[Thông tin 2] (Độ liên quan: 0.012)
+Tên món ăn: Salmon Teriyaki Don
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cá hồi Na Uy áp chảo sốt teriyaki, cơm Nhật, rong biển.
+Miêu tả dài: Miếng cá hồi Na Uy phi-lê dày 180g, áp chảo tái mặt ngoài, sốt teriyaki ngọt mặn đậm đà. Đặt lên bát cơm nóng, rắc mè rang và hành lá thái nhỏ.
+Đơn giá: 295,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Salmon Teriyaki Don
+
+[Thông tin 3] (Độ liên quan: 0.005)
+Tên món ăn: Unagi Don - Cơm Lươn Nướng Nhật
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Lươn Nhật nướng kabayaki, sốt tare ngọt đậm, cơm Nhật nóng hổi.
+Miêu tả dài: Con lươn Nhật sống nặng 250-300g được hấp sơ rồi nướng than 3 lần với sốt tare gia truyền hơn 100 năm tuổi. Đặt lên bát cơm Koshihikari nóng hổi, rắc thêm chút bột sansho và hành lá thái nhỏ.
+Đơn giá: 380,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Unagi Don - Cơm Lươn Nướng Nhật
+
+Câu trả lời:
+Kaisen Chirashi Don giá 420,000 VNĐ một bát, vẫn còn hàng.
+
+================================================================================
+Câu hỏi 9: Spicy Miso Ramen cay lắm không, và giá bao nhiêu ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.991)
+Tên món ăn: Spicy Miso Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Miso Hokkaido cay nhẹ, thịt heo băm xào cay, bắp cải, giá đỗ.
+Miêu tả dài: Nước dùng miso đỏ Hokkaido kết hợp 3 loại ớt Nhật cay vừa phải, thịt heo băm xào cay kiểu Tứ Xuyên nhưng điều chỉnh theo khẩu vị Nhật. Topping đầy đặn với bắp cải luộc, giá đỗ, bơ tan chảy và mực cay.
+Đơn giá: 198,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Spicy Miso Ramen
+
+[Thông tin 2] (Độ liên quan: 0.010)
+Tên món ăn: Tsukemen - Mì Chấm Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.
+Miêu tả dài: Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tsukemen - Mì Chấm Ramen
+
+[Thông tin 3] (Độ liên quan: 0.005)
+Tên món ăn: Shoyu Ramen Cổ Điển
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Nước dùng gà + cá ngừ khô, xì dầu Nhật 150 năm tuổi, chashu.
+Miêu tả dài: Nước dùng trong veo ninh từ xương gà và cá ngừ khô katsuo, thêm xì dầu Koikuchi 150 năm tuổi của Kikkoman. Mì tươi, chashu vai heo mềm, măng khô menma và hành lá.
+Đơn giá: 175,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Shoyu Ramen Cổ Điển
+
+Câu trả lời:
+Spicy Miso Ramen cay nhẹ, đơn giá là 198.000 VNĐ. Bạn muốn đặt món không?
+
+================================================================================
+Câu hỏi 10: Tsukemen là món gì vậy, ăn như thế nào?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.678)
+Tên món ăn: Tsukemen - Mì Chấm Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.
+Miêu tả dài: Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tsukemen - Mì Chấm Ramen
+
+[Thông tin 2] (Độ liên quan: 0.003)
+Tên món ăn: Dorayaki Nhân Đậu Đỏ
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.
+Miêu tả dài: Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.
+Đơn giá: 60,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Dorayaki Nhân Đậu Đỏ
+
+[Thông tin 3] (Độ liên quan: 0.002)
+Tên món ăn: Shoyu Ramen Cổ Điển
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Nước dùng gà + cá ngừ khô, xì dầu Nhật 150 năm tuổi, chashu.
+Miêu tả dài: Nước dùng trong veo ninh từ xương gà và cá ngừ khô katsuo, thêm xì dầu Koikuchi 150 năm tuổi của Kikkoman. Mì tươi, chashu vai heo mềm, măng khô menma và hành lá.
+Đơn giá: 175,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Shoyu Ramen Cổ Điển
+
+Câu trả lời:
+Tsukemen là mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần. Bạn chấm từng miếng mì rồi có thể thêm nước súp uống. Món này vẫn còn hàng.
+
+================================================================================
+Câu hỏi 11: Ebi Tempura Udon có mấy con tôm và giá bao nhiêu?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.996)
+Tên món ăn: Ebi Tempura Udon
+Món thuộc hạng mục: Udon & Soba
+Miêu tả ngắn: Mì udon nóng, nước dùng dashi, 4 con tôm tempura lớn.
+Miêu tả dài: Mì udon tươi dai, nước dùng dashi trong veo từ cá ngừ khô và tảo bẹ. Topping gồm 4 con tôm sú tempura cỡ lớn, hành lá, gừng hồng và chút bột ớt shichimi.
+Đơn giá: 210,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Ebi Tempura Udon
+
+[Thông tin 2] (Độ liên quan: 0.142)
+Tên món ăn: Tempura Moriawase
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Tôm sú, cá hương, cà tím, khoai lang, bí đỏ chiên tempura.
+Miêu tả dài: Tôm sú tươi size 8-10 con/kg, cá hương, các loại rau củ theo mùa được nhúng bột tempura lạnh và chiên ở 180°C để giữ độ giòn lâu. Chấm cùng nước tentsuyu và củ cải trắng bào.
+Đơn giá: 250,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tempura Moriawase
+
+[Thông tin 3] (Độ liên quan: 0.005)
+Tên món ăn: Sushi Set Đặc Biệt (12 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.
+Miêu tả dài: Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.
+Đơn giá: 450,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sushi Set Đặc Biệt (12 miếng)
+
+Câu trả lời:
+Ebi Tempura Udon có 4 con tôm. Giá của món này là 210.000 VNĐ.
+
+================================================================================
+Câu hỏi 12: Quán có món mì lạnh Zaru Soba không ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.770)
+Tên món ăn: Zaru Soba - Mì Kiều Mạch Lạnh
+Món thuộc hạng mục: Udon & Soba
+Miêu tả ngắn: Mì soba lạnh, nước chấm mentsuyu, wasabi, hành lá.
+Miêu tả dài: Mì kiều mạch soba 80% buckwheat, cán mỏng và cắt đều tay. Để lạnh trên mâm tre, chấm nước mentsuyu mát lạnh có wasabi và hành lá thái nhỏ.
+Đơn giá: 145,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Zaru Soba - Mì Kiều Mạch Lạnh
+
+[Thông tin 2] (Độ liên quan: 0.001)
+Tên món ăn: Ebi Tempura Udon
+Món thuộc hạng mục: Udon & Soba
+Miêu tả ngắn: Mì udon nóng, nước dùng dashi, 4 con tôm tempura lớn.
+Miêu tả dài: Mì udon tươi dai, nước dùng dashi trong veo từ cá ngừ khô và tảo bẹ. Topping gồm 4 con tôm sú tempura cỡ lớn, hành lá, gừng hồng và chút bột ớt shichimi.
+Đơn giá: 210,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Ebi Tempura Udon
+
+[Thông tin 3] (Độ liên quan: 0.001)
+Tên món ăn: Tsukemen - Mì Chấm Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.
+Miêu tả dài: Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tsukemen - Mì Chấm Ramen
+
+Câu trả lời:
+Quán có món mì lạnh Zaru Soba, bạn muốn đặt không? Đơn giá là 145.000 VNĐ.
+
+================================================================================
+Câu hỏi 13: Gyudon – cơm thịt bò giá bao nhiêu và có gì kèm theo?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.996)
+Tên món ăn: Gyudon - Cơm Thịt Bò Nhật
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Thịt bò Wagyu thái mỏng nấu kiểu Nhật, hành tây, trứng gà ta.
+Miêu tả dài: Thịt bò Wagyu Úc/Mỹ thái mỏng nấu với nước tương, mirin, sake và đường theo công thức Yoshinoya cổ điển. Hành tây ngọt, trứng gà ta lòng đào, kèm dưa chua đỏ shiba và mù tạt.
+Đơn giá: 165,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Gyudon - Cơm Thịt Bò Nhật
+
+[Thông tin 2] (Độ liên quan: 0.006)
+Tên món ăn: Katsu Curry - Cơm Cà Ri Nhật + Thịt Cốt Lết
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cà ri Nhật sánh đặc, thịt heo cốt lết chiên xù, fukujinzuke.
+Miêu tả dài: Cà ri Nhật nấu từ hơn 20 loại gia vị, thêm táo và mật ong cho vị ngọt thanh. Thịt cốt lết heo chiên xù giòn rụm, cắt khoanh đẹp mắt. Kèm cơm Nhật, fukujinzuke và rau củ ngâm.
+Đơn giá: 175,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Katsu Curry - Cơm Cà Ri Nhật + Thịt Cốt Lết
+
+[Thông tin 3] (Độ liên quan: 0.006)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+Câu trả lời:
+Gyudon – Cơm Thịt Bò Nhật giá 165.000 VNĐ. Món này có hành tây, trứng gà ta và dưa chua đỏ Shiba.
+
+================================================================================
+Câu hỏi 14: Katsu Curry có kèm thịt heo chiên xù không, giá bao nhiêu?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.995)
+Tên món ăn: Katsu Curry - Cơm Cà Ri Nhật + Thịt Cốt Lết
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cà ri Nhật sánh đặc, thịt heo cốt lết chiên xù, fukujinzuke.
+Miêu tả dài: Cà ri Nhật nấu từ hơn 20 loại gia vị, thêm táo và mật ong cho vị ngọt thanh. Thịt cốt lết heo chiên xù giòn rụm, cắt khoanh đẹp mắt. Kèm cơm Nhật, fukujinzuke và rau củ ngâm.
+Đơn giá: 175,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Katsu Curry - Cơm Cà Ri Nhật + Thịt Cốt Lết
+
+[Thông tin 2] (Độ liên quan: 0.003)
+Tên món ăn: Shoyu Ramen Cổ Điển
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Nước dùng gà + cá ngừ khô, xì dầu Nhật 150 năm tuổi, chashu.
+Miêu tả dài: Nước dùng trong veo ninh từ xương gà và cá ngừ khô katsuo, thêm xì dầu Koikuchi 150 năm tuổi của Kikkoman. Mì tươi, chashu vai heo mềm, măng khô menma và hành lá.
+Đơn giá: 175,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Shoyu Ramen Cổ Điển
+
+[Thông tin 3] (Độ liên quan: 0.001)
+Tên món ăn: Spicy Miso Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Miso Hokkaido cay nhẹ, thịt heo băm xào cay, bắp cải, giá đỗ.
+Miêu tả dài: Nước dùng miso đỏ Hokkaido kết hợp 3 loại ớt Nhật cay vừa phải, thịt heo băm xào cay kiểu Tứ Xuyên nhưng điều chỉnh theo khẩu vị Nhật. Topping đầy đặn với bắp cải luộc, giá đỗ, bơ tan chảy và mực cay.
+Đơn giá: 198,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Spicy Miso Ramen
+
+Câu trả lời:
+Katsu Curry có kèm thịt heo chiên xù. Giá của món này là 175,000 VNĐ.
+
+================================================================================
+Câu hỏi 15: Takoyaki một phần mấy viên và giá bao nhiêu tiền?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.707)
+Tên món ăn: Takoyaki - Bạch Tuộc Nướng Viên (8 viên)
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Viên bạch tuộc nóng hổi, sốt takoyaki, mayonnaise, cá bào.
+Miêu tả dài: Bạch tuộc nguyên con được cắt khối đặt giữa viên bột, nướng trong khuôn đồng cho vỏ ngoài giòn, bên trong mềm mịn. Phủ sốt takoyaki ngọt, mayo Nhật, rong biển và cá bào katsuobushi nhảy múa.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Takoyaki - Bạch Tuộc Nướng Viên (8 viên)
+
+[Thông tin 2] (Độ liên quan: 0.003)
+Tên món ăn: Sushi Set Đặc Biệt (12 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.
+Miêu tả dài: Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.
+Đơn giá: 450,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sushi Set Đặc Biệt (12 miếng)
+
+[Thông tin 3] (Độ liên quan: 0.002)
+Tên món ăn: Dorayaki Nhân Đậu Đỏ
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.
+Miêu tả dài: Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.
+Đơn giá: 60,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Dorayaki Nhân Đậu Đỏ
+
+Câu trả lời:
+Takoyaki gồm 8 viên, giá là 85.000 VNĐ. Bạn muốn đặt không?
+
+================================================================================
+Câu hỏi 16: Chawanmushi là món gì, ăn nóng hay lạnh ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.907)
+Tên món ăn: Chawanmushi - Trứng Hấp Kiểu Nhật
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Trứng hấp mịn màng với tôm, nấm đông cô, ginkgo, nước dùng dashi.
+Miêu tả dài: Trứng gà ta đánh tan với nước dùng dashi tỉ lệ 1:3, hấp cách thủy 12 phút ở 85°C. Bên trong có tôm luộc, nấm đông cô, bạch quả và chút thịt gà. Ăn nóng, mịn như lụa.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Chawanmushi - Trứng Hấp Kiểu Nhật
+
+[Thông tin 2] (Độ liên quan: 0.004)
+Tên món ăn: Tsukemen - Mì Chấm Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.
+Miêu tả dài: Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tsukemen - Mì Chấm Ramen
+
+[Thông tin 3] (Độ liên quan: 0.002)
+Tên món ăn: Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh mochi dẻo nhân kem lạnh, 3 vị trong 1 hộp.
+Miêu tả dài: Vỏ mochi dẻo làm từ bột nếp Nhật, nhân kem lạnh vị dâu tây, trà xanh matcha và xoài Đài Loan. Bảo quản đông lạnh, ăn lạnh cực ngon.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+
+Câu trả lời:
+Chawanmushi là trứng hấp kiểu Nhật, ăn nóng. Bạn muốn đặt món này không?
+
+================================================================================
+Câu hỏi 17: Salmon Teriyaki Don giá bao nhiêu và miếng cá hồi có dày không?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.995)
+Tên món ăn: Salmon Teriyaki Don
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cá hồi Na Uy áp chảo sốt teriyaki, cơm Nhật, rong biển.
+Miêu tả dài: Miếng cá hồi Na Uy phi-lê dày 180g, áp chảo tái mặt ngoài, sốt teriyaki ngọt mặn đậm đà. Đặt lên bát cơm nóng, rắc mè rang và hành lá thái nhỏ.
+Đơn giá: 295,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Salmon Teriyaki Don
+
+[Thông tin 2] (Độ liên quan: 0.008)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+[Thông tin 3] (Độ liên quan: 0.004)
+Tên món ăn: Aburi Salmon Mentai Roll (8 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Cá hồi Na Uy khò lửa, sốt mentaiko, phô mai tan chảy, bọc rong biển giòn.
+Miêu tả dài: Cá hồi Na Uy tươi được khò lửa nhẹ mặt trên, phủ sốt trứng cá tuyết mentaiko nhà làm béo ngậy, phô mai mozzarella tan chảy, cuốn cùng cơm sushi dẻo và rong biển nori cao cấp. Cắt 8 miếng vừa ăn.
+Đơn giá: 220,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Aburi Salmon Mentai Roll (8 miếng)
+
+Câu trả lời:
+Salmon Teriyaki Don giá 295.000 VNĐ. Miếng cá hồi dày khoảng 180 gram, được áp chảo tái mặt ngoài.
+
+================================================================================
+Câu hỏi 18: Mochi kem có những vị nào và giá một hộp bao nhiêu?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.987)
+Tên món ăn: Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh mochi dẻo nhân kem lạnh, 3 vị trong 1 hộp.
+Miêu tả dài: Vỏ mochi dẻo làm từ bột nếp Nhật, nhân kem lạnh vị dâu tây, trà xanh matcha và xoài Đài Loan. Bảo quản đông lạnh, ăn lạnh cực ngon.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+
+[Thông tin 2] (Độ liên quan: 0.026)
+Tên món ăn: Anmitsu - Thạch Trái Cây Nhật
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Thạch agar, đậu đỏ, trái cây tươi, mật đen, kem mochi.
+Miêu tả dài: Thạch agar trong veo cắt hạt lựu, đậu đỏ ngọt, trái cây theo mùa (dâu, xoài, thanh long), chút kem mochi và rưới mật đen kuromitsu lên trên.
+Đơn giá: 80,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Anmitsu - Thạch Trái Cây Nhật
+
+[Thông tin 3] (Độ liên quan: 0.008)
+Tên món ăn: Warabi Mochi Trà Xanh
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Thạch chiến đấu trong veo, bột kinako, mật đen kuromitsu.
+Miêu tả dài: Thạch làm từ tinh bột bracken, trong veo và dai mềm đặc trưng. Rắc bột đậu nành rang kinako thơm lừng, ăn kèm mật đen Okinawa kuromitsu.
+Đơn giá: 70,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Warabi Mochi Trà Xanh
+
+Câu trả lời:
+Mochi Kem 3 Vị có vị dâu tây, trà xanh matcha và xoài Đài Loan. Một hộp có giá 75.000 VNĐ.
+
+================================================================================
+Câu hỏi 19: Dorayaki nhân đậu đỏ giá bao nhiêu một cái?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.968)
+Tên món ăn: Dorayaki Nhân Đậu Đỏ
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.
+Miêu tả dài: Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.
+Đơn giá: 60,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Dorayaki Nhân Đậu Đỏ
+
+[Thông tin 2] (Độ liên quan: 0.007)
+Tên món ăn: Anmitsu - Thạch Trái Cây Nhật
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Thạch agar, đậu đỏ, trái cây tươi, mật đen, kem mochi.
+Miêu tả dài: Thạch agar trong veo cắt hạt lựu, đậu đỏ ngọt, trái cây theo mùa (dâu, xoài, thanh long), chút kem mochi và rưới mật đen kuromitsu lên trên.
+Đơn giá: 80,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Anmitsu - Thạch Trái Cây Nhật
+
+[Thông tin 3] (Độ liên quan: 0.001)
+Tên món ăn: Edamame - Đậu Nành Nhật Luộc
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Đậu nành Nhật non luộc muối biển, còn vỏ xanh mướt.
+Miêu tả dài: Đậu nành Nhật nhập khẩu, luộc vừa chín tới với muối biển Okinawa, giữ nguyên màu xanh đẹp mắt và vị ngọt tự nhiên. Món nhắm lý tưởng khi chờ món chính.
+Đơn giá: 55,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Edamame - Đậu Nành Nhật Luộc
+
+Câu trả lời:
+Dorayaki Nhân Đậu Đỏ giá 60,000 VNĐ một cái, còn hàng bạn nhé.
+
+================================================================================
+Câu hỏi 20: Black Garlic Oil Ramen có gì khác ramen thường ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.828)
+Tên món ăn: Black Garlic Oil Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Tonkotsu kết hợp dầu tỏi đen thơm lừng, thịt chashu hun khói.
+Miêu tả dài: Dựa trên nước dùng tonkotsu nguyên bản, thêm dầu tỏi đen lên men 45 ngày, tạo màu đen tuyền và hương thơm nồng nàn. Thịt chashu được hun khói nhẹ bằng gỗ anh đào Nhật Bản.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Black Garlic Oil Ramen
+
+[Thông tin 2] (Độ liên quan: 0.033)
+Tên món ăn: Tsukemen - Mì Chấm Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Mì lạnh riêng, nước chấm nóng đậm đặc gấp 3 lần.
+Miêu tả dài: Mì tươi dày dai để lạnh, nước chấm nóng nấu từ xương heo và cá ngừ khô cô đặc gấp 3 lần ramen thường. Chấm từng miếng mì, cuối cùng có thể xin thêm nước súp để uống.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tsukemen - Mì Chấm Ramen
+
+[Thông tin 3] (Độ liên quan: 0.007)
+Tên món ăn: Spicy Miso Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Miso Hokkaido cay nhẹ, thịt heo băm xào cay, bắp cải, giá đỗ.
+Miêu tả dài: Nước dùng miso đỏ Hokkaido kết hợp 3 loại ớt Nhật cay vừa phải, thịt heo băm xào cay kiểu Tứ Xuyên nhưng điều chỉnh theo khẩu vị Nhật. Topping đầy đặn với bắp cải luộc, giá đỗ, bơ tan chảy và mực cay.
+Đơn giá: 198,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Spicy Miso Ramen
+
+Câu trả lời:
+Black Garlic Oil Ramen khác với ramen thường ở chỗ có thêm dầu tỏi đen lên men 45 ngày, tạo màu đen tuyền và hương thơm nồng nàn. Ngoài ra, thịt chashu được hun khói nhẹ bằng gỗ anh đào Nhật Bản.
+
+================================================================================
+Câu hỏi 21: Tempura Moriawase gồm những loại hải sản và rau củ nào?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.993)
+Tên món ăn: Tempura Moriawase
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Tôm sú, cá hương, cà tím, khoai lang, bí đỏ chiên tempura.
+Miêu tả dài: Tôm sú tươi size 8-10 con/kg, cá hương, các loại rau củ theo mùa được nhúng bột tempura lạnh và chiên ở 180°C để giữ độ giòn lâu. Chấm cùng nước tentsuyu và củ cải trắng bào.
+Đơn giá: 250,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tempura Moriawase
+
+[Thông tin 2] (Độ liên quan: 0.010)
+Tên món ăn: Ebi Tempura Udon
+Món thuộc hạng mục: Udon & Soba
+Miêu tả ngắn: Mì udon nóng, nước dùng dashi, 4 con tôm tempura lớn.
+Miêu tả dài: Mì udon tươi dai, nước dùng dashi trong veo từ cá ngừ khô và tảo bẹ. Topping gồm 4 con tôm sú tempura cỡ lớn, hành lá, gừng hồng và chút bột ớt shichimi.
+Đơn giá: 210,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Ebi Tempura Udon
+
+[Thông tin 3] (Độ liên quan: 0.004)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+Câu trả lời:
+Tempura Moriawase gồm tôm sú, cá hương, cà tím, và bí đỏ.
+
+================================================================================
+Câu hỏi 22: Oyako Don giá bao nhiêu, có giống cơm gà trứng Việt Nam không?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.955)
+Tên món ăn: Oyako Don - Cơm Gà Trứng Nhật
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Gà ta nấu nước tương, trứng gà đánh tan, hành tây.
+Miêu tả dài: Thịt đùi gà ta lọc xương, nấu với nước tương-mirin và hành tây ngọt. Khi gần chín đổ trứng gà đánh tan lên trên, đậy nắp 10 giây cho trứng chín tới. Rưới lên cơm nóng.
+Đơn giá: 135,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Oyako Don - Cơm Gà Trứng Nhật
+
+[Thông tin 2] (Độ liên quan: 0.012)
+Tên món ăn: Gyudon - Cơm Thịt Bò Nhật
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Thịt bò Wagyu thái mỏng nấu kiểu Nhật, hành tây, trứng gà ta.
+Miêu tả dài: Thịt bò Wagyu Úc/Mỹ thái mỏng nấu với nước tương, mirin, sake và đường theo công thức Yoshinoya cổ điển. Hành tây ngọt, trứng gà ta lòng đào, kèm dưa chua đỏ shiba và mù tạt.
+Đơn giá: 165,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Gyudon - Cơm Thịt Bò Nhật
+
+[Thông tin 3] (Độ liên quan: 0.011)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+Câu trả lời:
+Oyako Don giá 135.000 VNĐ. Đây là cơm gà trứng Nhật Bản, khác với cơm gà trứng Việt Nam thường có thêm rau và hành.
+
+================================================================================
+Câu hỏi 23: Warabi Mochi ăn kèm gì và giá bao nhiêu?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.923)
+Tên món ăn: Warabi Mochi Trà Xanh
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Thạch chiến đấu trong veo, bột kinako, mật đen kuromitsu.
+Miêu tả dài: Thạch làm từ tinh bột bracken, trong veo và dai mềm đặc trưng. Rắc bột đậu nành rang kinako thơm lừng, ăn kèm mật đen Okinawa kuromitsu.
+Đơn giá: 70,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Warabi Mochi Trà Xanh
+
+[Thông tin 2] (Độ liên quan: 0.034)
+Tên món ăn: Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh mochi dẻo nhân kem lạnh, 3 vị trong 1 hộp.
+Miêu tả dài: Vỏ mochi dẻo làm từ bột nếp Nhật, nhân kem lạnh vị dâu tây, trà xanh matcha và xoài Đài Loan. Bảo quản đông lạnh, ăn lạnh cực ngon.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+
+[Thông tin 3] (Độ liên quan: 0.008)
+Tên món ăn: Sashimi Tổng Hợp 5 Loại (15 lát)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Cá hồi Na Uy, cá ngừ otoro, bạch tuộc, sò đỏ, cá tráp Nhật.
+Miêu tả dài: 15 lát sashimi dày cắt chuẩn tay đầu bếp 15 năm kinh nghiệm. Nguyên liệu bay trực tiếp từ Tsukiji và Hokkaido mỗi sáng. Kèm củ cải bào sợi, lá shiso và wasabi tươi xay.
+Đơn giá: 580,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sashimi Tổng Hợp 5 Loại (15 lát)
+
+Câu trả lời:
+Warabi Mochi Trà Xanh ăn kèm mật đen kuromitsu. Giá là 70,000 VNĐ.
+
+================================================================================
+Câu hỏi 24: Yuzu Cheesecake có vị chua nhiều không, giá thế nào ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.988)
+Tên món ăn: Yuzu Cheesecake
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Cheesecake lạnh vị chanh yuzu Nhật Bản, đế bánh quy.
+Miêu tả dài: Phô mai cream cheese kết hợp nước và vỏ yuzu tươi từ Kochi, tạo vị chua thanh mát đặc trưng. Đế bánh quy bơ giòn, trang trí lát yuzu sấy.
+Đơn giá: 95,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Yuzu Cheesecake
+
+[Thông tin 2] (Độ liên quan: 0.000)
+Tên món ăn: Matcha Tiramisu
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Tiramisu vị trà xanh Matcha Uji, phô mai mascarpone.
+Miêu tả dài: Lớp bánh ladyfinger thấm cà phê và rượu rum nhẹ, xen kẽ kem mascarpone trộn bột matcha Uji thượng hạng. Rắc thêm bột matcha và đậu đỏ ngọt.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Matcha Tiramisu
+
+[Thông tin 3] (Độ liên quan: 0.000)
+Tên món ăn: Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh mochi dẻo nhân kem lạnh, 3 vị trong 1 hộp.
+Miêu tả dài: Vỏ mochi dẻo làm từ bột nếp Nhật, nhân kem lạnh vị dâu tây, trà xanh matcha và xoài Đài Loan. Bảo quản đông lạnh, ăn lạnh cực ngon.
+Đơn giá: 75,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Mochi Kem 3 Vị (Dâu - Matcha - Xoài)
+
+Câu trả lời:
+Yuzu Cheesecake có vị chua thanh mát, rất đặc trưng. Giá của nó là 95,000 VNĐ.
+
+================================================================================
+Câu hỏi 25: Anmitsu có những topping gì vậy anh/chị?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.379)
+Tên món ăn: Anmitsu - Thạch Trái Cây Nhật
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Thạch agar, đậu đỏ, trái cây tươi, mật đen, kem mochi.
+Miêu tả dài: Thạch agar trong veo cắt hạt lựu, đậu đỏ ngọt, trái cây theo mùa (dâu, xoài, thanh long), chút kem mochi và rưới mật đen kuromitsu lên trên.
+Đơn giá: 80,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Anmitsu - Thạch Trái Cây Nhật
+
+[Thông tin 2] (Độ liên quan: 0.003)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+[Thông tin 3] (Độ liên quan: 0.000)
+Tên món ăn: Matcha Tiramisu
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Tiramisu vị trà xanh Matcha Uji, phô mai mascarpone.
+Miêu tả dài: Lớp bánh ladyfinger thấm cà phê và rượu rum nhẹ, xen kẽ kem mascarpone trộn bột matcha Uji thượng hạng. Rắc thêm bột matcha và đậu đỏ ngọt.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Matcha Tiramisu
+
+Câu trả lời:
+Anmitsu có thạch agar, đậu đỏ, trái cây tươi, mật đen và kem mochi.
+
+================================================================================
+Câu hỏi 26: Hokkaido Milk Pudding giá bao nhiêu một phần?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.978)
+Tên món ăn: Hokkaido Milk Pudding
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh flan sữa Hokkaido nguyên chất, sốt caramel nhẹ.
+Miêu tả dài: Sử dụng 100% sữa tươi Hokkaido 3.8% fat, hấp cách thủy cho mềm mịn như lụa. Caramel thắng vừa đắng để cân bằng độ béo của sữa.
+Đơn giá: 65,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Hokkaido Milk Pudding
+
+[Thông tin 2] (Độ liên quan: 0.002)
+Tên món ăn: Dorayaki Nhân Đậu Đỏ
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.
+Miêu tả dài: Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.
+Đơn giá: 60,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Dorayaki Nhân Đậu Đỏ
+
+[Thông tin 3] (Độ liên quan: 0.002)
+Tên món ăn: Sushi Set Đặc Biệt (12 miếng)
+Món thuộc hạng mục: Sushi & Sashimi
+Miêu tả ngắn: Bộ sushi cao cấp với cá hồi Na Uy, bụng cá ngừ otoro, tôm ngọt, lươn nướng kabayaki.
+Miêu tả dài: Bộ 12 miếng được tuyển chọn từ nguyên liệu tươi nhất trong ngày: 3 cá hồi Na Uy, 2 bụng cá ngừ otoro tan chảy, 2 tôm luộc ngọt, 2 lươn nướng kabayaki, 1 sò đỏ Hokkaido, 1 trứng cuộn ngọt và 1 thanh cua. Kèm wasabi tươi, gừng hồng và nước tương Nhật cao cấp.
+Đơn giá: 450,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Sushi Set Đặc Biệt (12 miếng)
+
+Câu trả lời:
+Hokkaido Milk Pudding giá 65.000 VNĐ một phần. Còn hàng bạn nhé.
+
+================================================================================
+Câu hỏi 27: Shoyu Ramen có khác Tonkotsu Ramen nhiều không?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.198)
+Tên món ăn: Tonkotsu Ramen Truyền Thống
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Nước dùng xương heo ninh 18 tiếng, mì tươi, chashu, trứng lòng đào.
+Miêu tả dài: Nước dùng ninh xương ống heo và sụn trong 18 tiếng, tạo độ sánh và mùi thơm đặc trưng. Mì tươi dai làm tại chỗ, topping gồm 2 lát thịt vai heo chashu mềm tan, trứng lòng đào ajitama, măng khô, rong biển, hành lá và tỏi đen.
+Đơn giá: 185,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tonkotsu Ramen Truyền Thống
+
+[Thông tin 2] (Độ liên quan: 0.134)
+Tên món ăn: Shoyu Ramen Cổ Điển
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Nước dùng gà + cá ngừ khô, xì dầu Nhật 150 năm tuổi, chashu.
+Miêu tả dài: Nước dùng trong veo ninh từ xương gà và cá ngừ khô katsuo, thêm xì dầu Koikuchi 150 năm tuổi của Kikkoman. Mì tươi, chashu vai heo mềm, măng khô menma và hành lá.
+Đơn giá: 175,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Shoyu Ramen Cổ Điển
+
+[Thông tin 3] (Độ liên quan: 0.055)
+Tên món ăn: Black Garlic Oil Ramen
+Món thuộc hạng mục: Ramen
+Miêu tả ngắn: Tonkotsu kết hợp dầu tỏi đen thơm lừng, thịt chashu hun khói.
+Miêu tả dài: Dựa trên nước dùng tonkotsu nguyên bản, thêm dầu tỏi đen lên men 45 ngày, tạo màu đen tuyền và hương thơm nồng nàn. Thịt chashu được hun khói nhẹ bằng gỗ anh đào Nhật Bản.
+Đơn giá: 195,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Black Garlic Oil Ramen
+
+Câu trả lời:
+Shoyu Ramen chủ yếu khác Tonkotsu Ramen ở nước dùng. Tonkotsu Ramen dùng nước dùng xương heo, còn Shoyu Ramen dùng nước dùng gà và cá ngừ khô. Ngoài ra, Shoyu Ramen có thêm xì dầu đặc biệt của Nhật.
+
+================================================================================
+Câu hỏi 28: Tako Karaage là món gì và giá bao nhiêu?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.945)
+Tên món ăn: Tako Karaage - Bạch Tuộc Chiên Giòn
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Chân bạch tuộc Tây Ban Nha chiên bột, muối tiêu Nhật.
+Miêu tả dài: Chân bạch tuộc lớn nhập từ Tây Ban Nha, luộc sơ rồi áo bột chiên giòn tan bên ngoài, bên trong vẫn mềm ngọt. Rắc muối tiêu xanh Nhật Bản và chanh dây.
+Đơn giá: 190,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Tako Karaage - Bạch Tuộc Chiên Giòn
+
+[Thông tin 2] (Độ liên quan: 0.014)
+Tên món ăn: Takoyaki - Bạch Tuộc Nướng Viên (8 viên)
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Viên bạch tuộc nóng hổi, sốt takoyaki, mayonnaise, cá bào.
+Miêu tả dài: Bạch tuộc nguyên con được cắt khối đặt giữa viên bột, nướng trong khuôn đồng cho vỏ ngoài giòn, bên trong mềm mịn. Phủ sốt takoyaki ngọt, mayo Nhật, rong biển và cá bào katsuobushi nhảy múa.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Takoyaki - Bạch Tuộc Nướng Viên (8 viên)
+
+[Thông tin 3] (Độ liên quan: 0.003)
+Tên món ăn: Dorayaki Nhân Đậu Đỏ
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.
+Miêu tả dài: Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.
+Đơn giá: 60,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Dorayaki Nhân Đậu Đỏ
+
+Câu trả lời:
+Tako Karaage là chân bạch tuộc Tây Ban Nha chiên bột, bên ngoài giòn bên trong mềm ngọt. Giá của món này là 190.000 VNĐ.
+
+================================================================================
+Câu hỏi 29: Hôm nay còn Unagi Don không ạ, sợ hết lươn?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.682)
+Tên món ăn: Unagi Don - Cơm Lươn Nướng Nhật
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Lươn Nhật nướng kabayaki, sốt tare ngọt đậm, cơm Nhật nóng hổi.
+Miêu tả dài: Con lươn Nhật sống nặng 250-300g được hấp sơ rồi nướng than 3 lần với sốt tare gia truyền hơn 100 năm tuổi. Đặt lên bát cơm Koshihikari nóng hổi, rắc thêm chút bột sansho và hành lá thái nhỏ.
+Đơn giá: 380,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Unagi Don - Cơm Lươn Nướng Nhật
+
+[Thông tin 2] (Độ liên quan: 0.003)
+Tên món ăn: Kaisen Chirashi Don - Cơm Trộn Hải Sản
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cơm sushi trộn giấm, phủ đầy sashimi tươi và trứng cá.
+Miêu tả dài: Bát cơm sushi trộn giấm gạo nhẹ, phủ 10 loại topping: cá hồi, cá ngừ, bạch tuộc, sò đỏ, tôm ngọt, trứng cá hồi, trứng cá chuồn, thanh cua, lươn nướng và trứng cuộn ngọt.
+Đơn giá: 420,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Kaisen Chirashi Don - Cơm Trộn Hải Sản
+
+[Thông tin 3] (Độ liên quan: 0.002)
+Tên món ăn: Salmon Teriyaki Don
+Món thuộc hạng mục: Cơm & Donburi
+Miêu tả ngắn: Cá hồi Na Uy áp chảo sốt teriyaki, cơm Nhật, rong biển.
+Miêu tả dài: Miếng cá hồi Na Uy phi-lê dày 180g, áp chảo tái mặt ngoài, sốt teriyaki ngọt mặn đậm đà. Đặt lên bát cơm nóng, rắc mè rang và hành lá thái nhỏ.
+Đơn giá: 295,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Salmon Teriyaki Don
+
+Câu trả lời:
+Hôm nay vẫn còn Unagi Don - Cơm Lươn Nướng Nhật, bạn có muốn đặt không?
+
+================================================================================
+Câu hỏi 30: Edamame luộc giá bao nhiêu, có hợp nhắm bia không ạ?
+================================================================================
+
+Ngữ cảnh được truy xuất:
+[Thông tin 1] (Độ liên quan: 0.764)
+Tên món ăn: Edamame - Đậu Nành Nhật Luộc
+Món thuộc hạng mục: Món Chiên & Khai Vị
+Miêu tả ngắn: Đậu nành Nhật non luộc muối biển, còn vỏ xanh mướt.
+Miêu tả dài: Đậu nành Nhật nhập khẩu, luộc vừa chín tới với muối biển Okinawa, giữ nguyên màu xanh đẹp mắt và vị ngọt tự nhiên. Món nhắm lý tưởng khi chờ món chính.
+Đơn giá: 55,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Edamame - Đậu Nành Nhật Luộc
+
+[Thông tin 2] (Độ liên quan: 0.000)
+Tên món ăn: Matcha Tiramisu
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Tiramisu vị trà xanh Matcha Uji, phô mai mascarpone.
+Miêu tả dài: Lớp bánh ladyfinger thấm cà phê và rượu rum nhẹ, xen kẽ kem mascarpone trộn bột matcha Uji thượng hạng. Rắc thêm bột matcha và đậu đỏ ngọt.
+Đơn giá: 85,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Matcha Tiramisu
+
+[Thông tin 3] (Độ liên quan: 0.000)
+Tên món ăn: Dorayaki Nhân Đậu Đỏ
+Món thuộc hạng mục: Tráng Miệng
+Miêu tả ngắn: Bánh pancake Nhật kẹp nhân đậu đỏ ngọt nhà làm.
+Miêu tả dài: Hai lớp bánh pancake mềm xốp kẹp nhân đậu đỏ Hokkaido tán mịn, nấu với đường và chút muối để cân bằng vị ngọt. Món ăn tuổi thơ của Doraemon.
+Đơn giá: 60,000VNĐ
+Trạng thái: Vẫn còn hàng cho món Dorayaki Nhân Đậu Đỏ
+
+Câu trả lời:
+Edamame luộc giá 55.000đ, rất hợp để nhắm bia đấy. Bạn muốn đặt không?
+

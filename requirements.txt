@@ -1,0 +1,6 @@
+flagembedding 
+sentence-transformers 
+optimum 
+peft 
+einops
+faiss-cpu
